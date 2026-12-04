@@ -95,18 +95,6 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
 .acc-btn:hover .acc-num, .acc-btn:hover .acc-desc { color: #d6d8db; }
 .acc-btn:hover .acc-arrow { transform: translateX(4px); }
 
-/* ── Langages & outils ── */
-.acc-tools { border-top: 1px solid var(--a-line); padding: 2.6rem 0 4.5rem; }
-.acc-tools h2 { font-family: var(--a-mono); font-size: .8rem; letter-spacing: .1em; color: var(--a-border); font-weight: 700; margin-bottom: 1.8rem; }
-.acc-tools ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.8rem 1rem; }
-.acc-tools li { display: flex; flex-direction: column; align-items: center; gap: .55rem; min-width: 56px; }
-.acc-tools img {
-  width: 38px; height: 38px;
-  filter: grayscale(1); opacity: .75;
-  transition: filter .25s, opacity .25s, transform .25s;
-}
-.acc-tools span { font-size: .74rem; color: var(--a-sub); text-align: center; white-space: nowrap; }
-.acc-tools li:hover img { filter: none; opacity: 1; transform: translateY(-3px); }
 
 .acc-foot {
   text-align: center; padding: 0 1.5rem 2.5rem;
@@ -127,7 +115,6 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
   .acc-links { flex-wrap: wrap; gap: .8rem 1.2rem; }
   .acc-hero { min-height: auto; padding: 3.5rem 0 4.5rem; }
   .acc-menu { grid-template-columns: 1fr; }
-  .acc-tools ul { justify-content: flex-start; gap: 1.4rem 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
