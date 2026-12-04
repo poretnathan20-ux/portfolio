@@ -17,7 +17,7 @@
       font-family: var(--font-mono);
       background: var(--accent-light);
       color: var(--accent);
-      border: 1px solid rgba(61,92,65,.25);
+      border: 1px solid rgba(47,52,56,.25);
       padding: .25em .7em;
       border-radius: 6px;
       font-weight: 600;
@@ -55,7 +55,7 @@
       font-weight: 800;
       color: var(--accent);
       background: var(--accent-light);
-      border: 1px solid rgba(61,92,65,.25);
+      border: 1px solid rgba(47,52,56,.25);
       padding: .2em .65em;
       border-radius: 6px;
       letter-spacing: .04em;
@@ -124,7 +124,7 @@
       font-size: .7rem;
       font-family: var(--font-mono);
       background: var(--accent-light);
-      border: 1px solid rgba(61,92,65,.25);
+      border: 1px solid rgba(47,52,56,.25);
       color: var(--accent);
       padding: .15em .55em;
       border-radius: 4px;
@@ -255,10 +255,11 @@
     Nathan Poret<span class="nav-brand-full"> · Portfolio</span>
   </a>
   <div class="nav-links">
-    <a href="index.html"    class="nav-link">CV</a>
-    <a href="veille.html"   class="nav-link">Veille</a>
-    <a href="stage.html"    class="nav-link active">Stage</a>
-    <a href="rectorat.html" class="nav-link">Rectorat</a>
+    <a href="index.html"     class="nav-link">Accueil</a>
+    <a href="cv.html"        class="nav-link">CV</a>
+    <a href="rectorat.html"  class="nav-link">Réalisations</a>
+    <a href="stage.html"     class="nav-link active">Stage</a>
+    <a href="veille.html"    class="nav-link">Veille</a>
   </div>
 </nav>
 
@@ -382,7 +383,9 @@
               existantes (camelCase, Query Builder interne, composants ASP.NET WebForms).
             </p>
             <div class="mission-tags">
+              <a href="competence.html?code=B1.1.1&real=12&from=stage" class="mission-tag">B1.1.1</a>
               <a href="competence.html?code=B1.1.2&real=12&from=stage" class="mission-tag">B1.1.2</a>
+              <a href="competence.html?code=B1.1.6&real=12&from=stage" class="mission-tag">B1.1.6</a>
             </div>
           </div>
         </div>
@@ -469,6 +472,24 @@
           <h3 class="comp-block-title">Travailler en mode projet</h3>
         </div>
         <div class="mission-grid">
+          <div class="mission-card" id="m-prise-en-main-iris">
+            <div class="mission-head">
+              <div>
+                <div class="mission-title">Prise en main et planification du projet IRIS</div>
+                <div class="mission-comp">Travailler en mode projet</div>
+              </div>
+            </div>
+            <p class="mission-desc">
+              Avant de moderniser IRIS, j'ai analysé la structure du projet et ses contraintes
+              (application en production, fonctionnalités à préserver), puis planifié le travail avec
+              ma tutrice : priorisation des pages à traiter, calendrier sur les quatre semaines de stage
+              et ajustement du planning face aux tâches imprévues (icônes, requêtes SQL).
+            </p>
+            <div class="mission-tags">
+              <a href="competence.html?code=B1.4.1&real=09&from=stage" class="mission-tag">B1.4.1</a>
+              <a href="competence.html?code=B1.4.2&real=09&from=stage" class="mission-tag">B1.4.2</a>
+            </div>
+          </div>
           <div class="mission-card" id="m-reunions-d-equipe-hebdomadaires">
             <div class="mission-head">
               <div>
@@ -579,8 +600,8 @@
         <h2>Tableau de synthèse des compétences</h2>
         <p>
           Retrouve le détail de toutes les réalisations professionnelles (formation et stage) et
-          des compétences validées dans le cadre de l'épreuve E5, également disponible dans
-          l'onglet <a href="rectorat.html" style="color:var(--accent);font-weight:600;">Rectorat</a>.
+          des compétences mobilisées pour le bloc 1, également disponible dans
+          l'onglet <a href="rectorat.html" style="color:var(--accent);font-weight:600;">Réalisations</a>.
         </p>
         <div class="btn-group">
           <a class="btn btn-primary" href="NPO_bilanCompetences.xls" download>
@@ -595,7 +616,7 @@
 </div>
 
 <footer>
-  Portfolio de <a href="index.html">Nathan Poret</a> · BTS SIO SLAM · Session 2026 · Lycée La Châtaigneraie
+  Portfolio de <a href="index.html">Nathan Poret</a> · BTS SIO SLAM · Session 2027 · Lycée La Châtaigneraie
 </footer>
 
 <script src="nav.js"></script>

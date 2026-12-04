@@ -8,7 +8,12 @@
 document.addEventListener('DOMContentLoaded', () => {
 
   /* ── 1. Lien actif selon la page courante ── */
-  const page = window.location.pathname.split('/').pop() || 'index.html';
+  let page = window.location.pathname.split('/').pop() || 'index.html';
+  // Les fiches compétence dépendent de la page d'origine (Réalisations ou Stage)
+  if (page === 'competence.html') {
+    const from = new URLSearchParams(window.location.search).get('from');
+    page = from === 'stage' ? 'stage.html' : 'rectorat.html';
+  }
   document.querySelectorAll('.nav-link').forEach(link => {
     link.classList.remove('active');
     if (link.getAttribute('href') === page ||
@@ -28,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }, { threshold: 0.1 });
 
   document.querySelectorAll(
-    '.cv-section, .project-card, .theme-card, .outil-card, .news-card, .comp-card, .recto-card, .pro-section'
+    '.cv-section, .project-card, .theme-card, .outil-card, .news-card, .comp-card, .recto-card, .pro-section, .rg-card, .vl-intro, .vl-scope-col, .vl-tool'
   ).forEach((el, i) => {
     el.classList.add('reveal');
     el.style.transitionDelay = Math.min(i * 0.06, 0.4) + 's';

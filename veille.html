@@ -43,7 +43,7 @@
     .news-month-header::after {
       content: "+";
       font-size: 1.1rem;
-      color: #8a8f98;
+      color: var(--text-muted);
       width: 1.2em;
       text-align: center;
     }
@@ -51,7 +51,7 @@
     .news-month-header .news-count {
       font-weight: 400;
       font-size: .8rem;
-      color: #8a8f98;
+      color: var(--text-muted);
       margin-right: auto;
       margin-left: .75rem;
     }
@@ -80,150 +80,246 @@
     Nathan Poret<span class="nav-brand-full"> · Portfolio</span>
   </a>
   <div class="nav-links">
-    <a href="index.html"    class="nav-link">CV</a>
-    <a href="veille.html"   class="nav-link active">Veille</a>
-    <a href="stage.html"    class="nav-link">Stage</a>
-    <a href="rectorat.html" class="nav-link">Rectorat</a>
+    <a href="index.html"     class="nav-link">Accueil</a>
+    <a href="cv.html"        class="nav-link">CV</a>
+    <a href="rectorat.html"  class="nav-link">Réalisations</a>
+    <a href="stage.html"     class="nav-link">Stage</a>
+    <a href="veille.html"    class="nav-link active">Veille</a>
   </div>
 </nav>
 
 <!-- HERO -->
-<div class="page-hero">
+<div class="page-hero vl-hero">
   <div class="eyebrow">Veille technologique</div>
   <h1>L’IA générative dans le développement</h1>
+  <p class="vl-lead">Comment les assistants d’IA écrivent, corrigent, testent et documentent du code,
+  et ce que cela change concrètement pour le métier de développeur.</p>
+  <div class="vl-meta">
+    <span><strong>4</strong> outils de veille</span>
+    <span><strong>2</strong> actualités par mois</span>
+    <a href="#actualites">Voir les actualités ↓</a>
+  </div>
 </div>
 
 <div class="page-body">
 
-  <!-- ══ 1. PRÉSENTATION DU THÈME ══ -->
+  <!-- ══ 1. LE SUJET ══ -->
   <section class="block">
-    <h2 class="block-title">Présentation du thème</h2>
-    <div class="two-col">
-
-      <div class="theme-card">
-        <div class="placeholder-icon">📌</div>
-        <h3>Thème de ma veille</h3>
+    <h2 class="block-title">Le sujet</h2>
+    <div class="vl-intro">
+      <div class="vl-intro-col">
+        <div class="vl-kicker">
+          Thème de ma veille
+        </div>
         <p>L’IA générative est aujourd’hui très utilisée dans le développement. Elle peut écrire du code,
         proposer des corrections, générer des tests, expliquer des fonctions ou encore créer de la
         documentation. Elle s’intègre directement dans les outils que les développeurs utilisent au quotidien
         (VS Code, GitHub, JetBrains...). Ce thème est important car il change la manière de programmer et
         devient une compétence recherchée en entreprise.</p>
       </div>
-
-      <div class="theme-card">
-        <div class="placeholder-icon">💡</div>
-        <h3>Pourquoi cette veille ?</h3>
+      <div class="vl-intro-col">
+        <div class="vl-kicker">
+          Pourquoi cette veille ?
+        </div>
         <p>J’ai choisi ce thème car il est directement lié au métier de développeur.
         L’IA générative est de plus en plus présente dans les entreprises et dans les outils modernes :
         elle permet de gagner du temps, d’améliorer la qualité du code et d’apprendre plus vite.
-        C’est un sujet riche avec beaucoup de nouveautés.
-        </p>
+        C’est un sujet riche avec beaucoup de nouveautés.</p>
       </div>
-
     </div>
   </section>
 
   <!-- ══ 2. BORNAGE ══ -->
   <section class="block">
     <h2 class="block-title">Bornage de la veille</h2>
-    <div class="two-col">
-
-      <div class="theme-card">
-        <div class="placeholder-icon">📐</div>
-        <h3>Ce que j'étudie</h3>
-        <p>
-          Je me concentre sur la façon dont l'IA générative aide les développeurs au quotidien :
-          écrire du code, trouver des erreurs, créer des tests et de la documentation.
-          Je regarde aussi comment ces outils changent le travail des développeurs,
-          ce qu'ils leur apportent et les problèmes qu'ils peuvent causer.
-        </p>
+    <div class="vl-scope">
+      <div class="vl-scope-col vl-scope-col--in">
+        <h3>Ce que j’étudie</h3>
+        <ul>
+          <li>L’écriture de code assistée par l’IA</li>
+          <li>La recherche et la correction d’erreurs</li>
+          <li>La création de tests et de documentation</li>
+          <li>Les changements dans le travail des développeurs</li>
+          <li>Ce que ces outils apportent, et les problèmes qu’ils peuvent causer</li>
+        </ul>
       </div>
-
-      <div class="theme-card">
-        <div class="placeholder-icon">🚫</div>
-        <h3>Ce que je n'étudie pas</h3>
-        <p>
-          Je ne parle pas de l'IA utilisée dans d'autres domaines comme la création d'images,
-          la musique ou la médecine. Je n'explique pas non plus comment les modèles d'IA
-          sont construits techniquement, car c'est un sujet très complexe qui s'éloigne
-          du développement logiciel.
-        </p>
+      <div class="vl-scope-col vl-scope-col--out">
+        <h3>Ce que je n’étudie pas</h3>
+        <ul>
+          <li>L’IA dans d’autres domaines : création d’images, musique, médecine</li>
+          <li>La construction technique des modèles d’IA, un sujet très complexe qui s’éloigne du développement logiciel</li>
+        </ul>
       </div>
-
-
-
     </div>
   </section>
 
   <!-- ══ 3. OUTILS ══ -->
   <section class="block" id="outils-section">
     <h2 class="block-title">Outils de veille utilisés</h2>
-    <div class="news-list">
+    <div class="vl-tools">
 
-      <article class="news-card">
-        <div class="news-date">
-          <div class="outil-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+      <article class="vl-tool">
+        <header class="vl-tool-head">
+          <div>
+            <h3>Google Alerts</h3>
+            <span class="vl-tool-type">Alertes par e-mail · veille passive</span>
           </div>
-        </div>
-        <div class="news-body">
-          <h3>Google Alerts</h3>
-          <p>Service gratuit de Google qui envoie des alertes par e-mail dès qu'un nouvel article correspond à tes mots-clés. Tu peux configurer des alertes sur "IA générative développement", "LLM code", "Copilot", etc.</p>
-          <div class="retour-label">Retour d'expérience</div>
-          <blockquote class="retour-text">Simple à mettre en place, idéal pour un premier niveau de veille passif. Je reçois quelques mails par semaine avec des articles pertinents sans avoir à chercher moi-même. Pratique mais parfois trop généraliste.</blockquote>
-        </div>
+        </header>
+        <p>Service gratuit de Google qui envoie des alertes par e-mail dès qu’un nouvel article correspond à mes mots-clés : « IA générative développement », « LLM code », « Copilot », etc.</p>
+        <blockquote class="vl-verdict">Simple à mettre en place, idéal pour un premier niveau de veille passif. Je reçois quelques mails par semaine avec des articles pertinents sans avoir à chercher moi-même. Pratique mais parfois trop généraliste.</blockquote>
       </article>
 
-      <article class="news-card">
-        <div class="news-date">
-          <div class="outil-icon">
-            <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+      <article class="vl-tool">
+        <header class="vl-tool-head">
+          <div>
+            <h3>GitHub (Trending &amp; Releases)</h3>
+            <span class="vl-tool-type">Source technique · quotidienne</span>
           </div>
-        </div>
-        <div class="news-body">
-          <h3>GitHub (Trending &amp; Releases)</h3>
-          <p>La page "Trending" de GitHub liste chaque jour les dépôts les plus populaires. C'est une source directe pour suivre les nouveaux outils IA liés au code : nouveaux modèles, extensions, frameworks.</p>
-          <div class="retour-label">Retour d'expérience</div>
-          <blockquote class="retour-text">Très concret et technique. J'y découvre des projets open-source en lien direct avec ce qu'on apprend en cours (API, scripts, web).</blockquote>
-        </div>
+        </header>
+        <p>La page « Trending » de GitHub liste chaque jour les dépôts les plus populaires. C’est une source directe pour suivre les nouveaux outils IA liés au code : nouveaux modèles, extensions, frameworks.</p>
+        <blockquote class="vl-verdict">Très concret et technique. J’y découvre des projets open-source en lien direct avec ce qu’on apprend en cours (API, scripts, web).</blockquote>
       </article>
 
-      <article class="news-card">
-        <div class="news-date">
-          <div class="outil-icon">
-            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      <article class="vl-tool">
+        <header class="vl-tool-head">
+          <div>
+            <h3>YouTube (chaînes tech FR/EN)</h3>
+            <span class="vl-tool-type">Vidéo · vulgarisation</span>
           </div>
-        </div>
-        <div class="news-body">
-          <h3>YouTube (chaînes tech FR/EN)</h3>
-          <p>Chaînes comme Underscore_, Fireship ou Thibault Louis pour suivre l'actualité IA de façon accessible. Les vidéos formats courts expliquent rapidement les nouveautés (GPT-4o, Claude, Gemini...).</p>
-          <div class="retour-label">Retour d'expérience</div>
-          <blockquote class="retour-text">Format vidéo plus facile à suivre que les articles. Idéal pour comprendre une nouveauté en 5–10 minutes. Moins précis techniquement qu'une doc officielle, mais parfait pour rester informé sans se perdre.</blockquote>
-        </div>
+        </header>
+        <p>Chaînes comme Underscore_, Fireship ou Thibault Louis pour suivre l’actualité IA de façon accessible. Les vidéos courtes expliquent rapidement les nouveautés (GPT-4o, Claude, Gemini...).</p>
+        <blockquote class="vl-verdict">Format vidéo plus facile à suivre que les articles. Idéal pour comprendre une nouveauté en 5–10 minutes. Moins précis techniquement qu’une doc officielle, mais parfait pour rester informé sans se perdre.</blockquote>
       </article>
 
-      <article class="news-card">
-        <div class="news-date">
-          <div class="outil-icon">
-            <svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+      <article class="vl-tool">
+        <header class="vl-tool-head">
+          <div>
+            <h3>IA générative (Claude · ChatGPT)</h3>
+            <span class="vl-tool-type">Assistant · synthèse et explication</span>
           </div>
-        </div>
-        <div class="news-body">
-          <h3>IA générative (Claude · ChatGPT)</h3>
-          <p>Utilisation directe d'assistants IA pour faire de la veille : synthétiser un article technique, comparer des outils ou expliquer un concept complexe lié aux nouveautés du domaine.</p>
-          <div class="retour-label">Retour d'expérience</div>
-          <blockquote class="retour-text">L'outil le plus polyvalent de ma veille. Je pose des questions précises sur une technologie que je viens de découvrir et j'obtiens une explication adaptée à mon niveau. Attention cependant à toujours vérifier les informations avec une source officielle.</blockquote>
-        </div>
+        </header>
+        <p>Utilisation directe d’assistants IA pour faire de la veille : synthétiser un article technique, comparer des outils ou expliquer un concept complexe lié aux nouveautés du domaine.</p>
+        <blockquote class="vl-verdict">L’outil le plus polyvalent de ma veille. Je pose des questions précises sur une technologie que je viens de découvrir et j’obtiens une explication adaptée à mon niveau. Attention cependant à toujours vérifier les informations avec une source officielle.</blockquote>
       </article>
 
     </div>
   </section>
+
+  <div id="actualites" class="vl-anchor"></div>
 
   <!-- ══ 3. ACTUALITÉS ══ -->
   <section class="block">
     <h2 class="block-title">Actualités récentes</h2>
 
     <div class="news-timeline">
+
+      <details class="news-month-group" id="novembre-2026">
+        <summary class="news-month-header">
+          <span>Novembre 2026</span>
+          <span class="news-count">2 actualités</span>
+        </summary>
+        <div class="news-list">
+
+      <article class="news-card">
+        <div class="news-date">
+          <span class="news-month">Nov</span>
+          <div class="news-sep"></div>
+          <span class="news-year">2026</span>
+        </div>
+        <div class="news-body">
+          <h3>Google lance Gemini 4 Neon, un modèle pensé pour coder à moindre coût</h3>
+          <p>Le 19 novembre 2026, Google a présenté Gemini 4 Neon, un modèle conçu pour les tâches complexes de développement logiciel. Selon les chiffres de Google, il se classe premier de l'Artificial Analysis Coding Agent Index (58,6 points), obtient 65,2 % sur Terminal-Bench 4.1 et revient 32 % moins cher par tâche que Gemini 4 Carbon, le modèle plus puissant de la gamme. Il est facturé 3 $ par million de tokens en entrée et 15 $ en sortie, et il est accessible via l'API Gemini dans Google AI Studio, dans Gemini for Business et dans l'environnement de développement Antigravity. Cette annonce montre que la concurrence entre modèles de code ne se joue plus seulement sur la performance brute : le coût par tâche devient un argument central pour les équipes qui utilisent des agents au quotidien.</p>
+          <div class="news-source"><a href="https://www.infoworld.com/article/4250618/google-launches-gemini-4-neon-touting-lower-costs-for-complex-ai-coding-tasks.html" target="_blank" rel="noopener">InfoWorld · infoworld.com</a></div>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-date">
+          <span class="news-month">Nov</span>
+          <div class="news-sep"></div>
+          <span class="news-year">2026</span>
+        </div>
+        <div class="news-body">
+          <h3>Mistral AI sort Vibe en application de bureau : l'agent de codage français arrive sur Mac et Windows</h3>
+          <p>Mi-novembre 2026, la startup française Mistral AI a lancé Vibe Desktop, une application pour macOS et Windows (Linux est annoncé « bientôt »). Le développeur peut y lancer des agents de codage en local ou dans le cloud, leur confier plusieurs tâches en parallèle, puis relire les modifications (diffs) et suivre les pull requests dans la même fenêtre. L'outil se connecte à plus de 100 services grâce à des connecteurs et au protocole MCP, et sa sortie accompagne celle de Mistral Large 4, un modèle à poids ouverts. Les développeurs européens peuvent tester l'offre Pro gratuitement pendant trois mois. C'est une alternative européenne à Claude Code, Codex ou Copilot, un critère qui compte pour les entreprises attentives à la souveraineté de leurs données.</p>
+          <div class="news-source"><a href="https://www.testingcatalog.com/icymi-mistral-launches-vibe-desktop-for-macos-and-windows/" target="_blank" rel="noopener">TestingCatalog · testingcatalog.com</a></div>
+        </div>
+      </article>
+
+        </div>
+      </details>
+
+      <details class="news-month-group" id="octobre-2026">
+        <summary class="news-month-header">
+          <span>Octobre 2026</span>
+          <span class="news-count">2 actualités</span>
+        </summary>
+        <div class="news-list">
+
+      <article class="news-card">
+        <div class="news-date">
+          <span class="news-month">Oct</span>
+          <div class="news-sep"></div>
+          <span class="news-year">2026</span>
+        </div>
+        <div class="news-body">
+          <h3>Étude de Harvard : les agents de codage écrivent 30 % de code en plus, mais la relecture devient le goulot d'étranglement</h3>
+          <p>Une étude de chercheurs de Harvard, relayée le 22 octobre 2026 par InfoQ, a analysé environ 300 millions d'événements de travail dans 718 entreprises entre 2021 et 2026. Après l'adoption d'agents de codage, le volume de code augmente nettement (+30 % de lignes, +20 % de commits, +23 % de pull requests), mais le nombre de tickets résolus ne progresse que de 12 %. La raison : le temps de relecture des pull requests augmente de 49 %, les commentaires par pull request de 53 %, et la part de pull requests à corriger double. L'étude rappelle que produire du code plus vite ne suffit pas : chaque ligne générée doit encore être relue et validée par un développeur, ce qui déplace le travail plutôt que de le supprimer.</p>
+          <div class="news-source"><a href="https://infoq.com/news/2026/10/jellyfish-ai-productivity" target="_blank" rel="noopener">InfoQ · infoq.com</a></div>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-date">
+          <span class="news-month">Oct</span>
+          <div class="news-sep"></div>
+          <span class="news-year">2026</span>
+        </div>
+        <div class="news-body">
+          <h3>Enquête Stack Overflow 2026 : les développeurs utilisent massivement l'IA, sans lui faire confiance pour décider</h3>
+          <p>Publiée début octobre 2026, l'enquête annuelle de Stack Overflow a recueilli 30 903 réponses de développeurs dans 169 pays. 66 % d'entre eux utilisent un assistant ou un agent de codage, et près d'un tiers des utilisateurs quotidiens y passent quatre heures ou plus par jour. Pourtant, seuls 7 % environ font confiance à l'IA pour une décision importante, contre 48 % lorsqu'ils peuvent facilement vérifier le résultat. 79 % jugent aussi important de connaître les sources d'une réponse générée. Ces chiffres confirment que l'IA est devenue un outil quotidien du développeur, mais que la vérification humaine reste indispensable.</p>
+          <div class="news-source"><a href="https://theregister.com/software/2026/10/10/stack-overflow-survey-finds-devs-hooked-on-ai-but-not-totally-sold-on-its-judgment/5301662" target="_blank" rel="noopener">The Register · theregister.com</a></div>
+        </div>
+      </article>
+
+        </div>
+      </details>
+
+      <details class="news-month-group" id="septembre-2026">
+        <summary class="news-month-header">
+          <span>Septembre 2026</span>
+          <span class="news-count">2 actualités</span>
+        </summary>
+        <div class="news-list">
+
+      <article class="news-card">
+        <div class="news-date">
+          <span class="news-month">Sept</span>
+          <div class="news-sep"></div>
+          <span class="news-year">2026</span>
+        </div>
+        <div class="news-body">
+          <h3>Claude Opus 5.5 : Anthropic promet le niveau de Fable 5.1 pour 40 % moins cher</h3>
+          <p>Le 22 septembre 2026, Anthropic a lancé Claude Opus 5.5, premier modèle de sa famille 5.5. D'après l'entreprise, il atteint le niveau de Claude Fable 5.1 sur la plupart des tâches et obtient 66,4 % sur Terminal-Bench 4.0, un test de tâches de développement en terminal, contre 55,8 % pour Fable 5.1. Son prix baisse à 4 $ par million de tokens en entrée et 20 $ en sortie, contre 5 $ et 25 $ auparavant, soit environ 40 % d'économie sur les usages courants. Le même jour, OpenAI a sorti GPT-6 Sol et GPT-6 Luna, deux modèles moins chers. La baisse des prix devient un enjeu aussi important que les performances, car les agents de codage consomment énormément de tokens.</p>
+          <div class="news-source"><a href="https://www.blogdumoderateur.com/claude-opus-5-5-anthropic/" target="_blank" rel="noopener">Blog du Modérateur · blogdumoderateur.com</a></div>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-date">
+          <span class="news-month">Sept</span>
+          <div class="news-sep"></div>
+          <span class="news-year">2026</span>
+        </div>
+        <div class="news-body">
+          <h3>OpenAI lance GPT-6 Astra dans ChatGPT et Codex, avec un déploiement prudent</h3>
+          <p>Début septembre 2026, OpenAI a dévoilé GPT-6 Astra, son nouveau modèle phare, disponible dans ChatGPT, dans son agent de codage Codex et via son API. OpenAI explique que le modèle atteint le seuil « critique » en cybersécurité de son cadre d'évaluation des risques (Preparedness Framework) : il a obtenu 100 % sur ExploitBench, un test qui mesure la capacité à produire du code d'attaque. Le déploiement s'est donc fait progressivement, abonnement par abonnement. Cette annonce illustre un enjeu de plus en plus présent : plus un modèle est doué pour écrire du code, plus il peut aussi être détourné pour créer des failles, ce qui oblige les éditeurs à encadrer son accès.</p>
+          <div class="news-source"><a href="https://9to5mac.com/2026/09/03/openai-releasing-major-upgrade-to-chatgpt-and-codex-with-gpt-6-astra-details-here/" target="_blank" rel="noopener">9to5Mac · 9to5mac.com</a></div>
+        </div>
+      </article>
+
+        </div>
+      </details>
 
       <details class="news-month-group" id="aout-2026">
         <summary class="news-month-header">
@@ -447,7 +543,7 @@
 </div>
 
 <footer>
-  Portfolio de <a href="index.html">Nathan Poret</a> · BTS SIO SLAM · Session 2026 · Lycée La Châtaigneraie
+  Portfolio de <a href="index.html">Nathan Poret</a> · BTS SIO SLAM · Session 2027 · Lycée La Châtaigneraie
 </footer>
 
 <script src="nav.js"></script>
