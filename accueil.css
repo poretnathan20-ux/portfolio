@@ -95,7 +95,6 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; }
 .acc-btn:hover .acc-num, .acc-btn:hover .acc-desc { color: #d6d8db; }
 .acc-btn:hover .acc-arrow { transform: translateX(4px); }
 
-
 .acc-foot {
   text-align: center; padding: 0 1.5rem 2.5rem;
   font-family: var(--a-mono); font-size: .74rem; color: #6f747b;

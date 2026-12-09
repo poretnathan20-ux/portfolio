@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Réalisations · Nathan Poret</title>
   <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Carte d'une sous-compétence : liste des réalisations qu'elle regroupe */
+    .rg-reals { list-style: none; display: flex; flex-direction: column; gap: .35rem; margin: .1rem 0 .2rem; }
+    .rg-reals li { display: flex; gap: .55rem; align-items: baseline; font-family: var(--font-head); font-size: .86rem; line-height: 1.35; color: var(--text-muted); }
+    .rg-reals .rg-num { flex-shrink: 0; }
+    .rg-ctx.is-stage { color: #8a5a1c; background: var(--accent3-light); }
+    .rg-count { font-family: var(--font-mono); font-size: .7rem; color: var(--text-muted); margin-top: auto; padding-top: .4rem; }
+  </style>
 </head>
 <body>
 
@@ -26,7 +34,7 @@
 <div class="page-hero rg-hero">
   <div class="eyebrow">Bloc 1 · Support et mise à disposition de services informatiques</div>
   <h1>Réalisations professionnelles</h1>
-  <p>18 réalisations, 10 en formation et 8 en stage. Choisis une compétence pour voir
+  <p>18 réalisations, 13 en formation et 5 en stage. Choisis une compétence pour voir
   les réalisations qui la prouvent, puis ouvre une carte pour sa fiche détaillée.</p>
 </div>
 
@@ -42,8 +50,8 @@
       <button type="button" class="rg-cov" data-bloc="1.1" aria-pressed="false">
         <span class="rg-cov-code">B1.1</span>
         <span class="rg-cov-lbl">Patrimoine informatique</span>
-        <span class="rg-cov-bar"><span style="width:80%"></span></span>
-        <span class="rg-cov-n">4 réalisations</span>
+        <span class="rg-cov-bar"><span style="width:100%"></span></span>
+        <span class="rg-cov-n">6 réalisations</span>
       </button>
       <button type="button" class="rg-cov" data-bloc="1.2" aria-pressed="false">
         <span class="rg-cov-code">B1.2</span>
@@ -60,20 +68,20 @@
       <button type="button" class="rg-cov" data-bloc="1.4" aria-pressed="false">
         <span class="rg-cov-code">B1.4</span>
         <span class="rg-cov-lbl">Travail en mode projet</span>
-        <span class="rg-cov-bar"><span style="width:80%"></span></span>
-        <span class="rg-cov-n">4 réalisations</span>
+        <span class="rg-cov-bar"><span style="width:60%"></span></span>
+        <span class="rg-cov-n">3 réalisations</span>
       </button>
       <button type="button" class="rg-cov" data-bloc="1.5" aria-pressed="false">
         <span class="rg-cov-code">B1.5</span>
         <span class="rg-cov-lbl">Mise à disposition d'un service</span>
-        <span class="rg-cov-bar"><span style="width:80%"></span></span>
-        <span class="rg-cov-n">4 réalisations</span>
+        <span class="rg-cov-bar"><span style="width:60%"></span></span>
+        <span class="rg-cov-n">3 réalisations</span>
       </button>
       <button type="button" class="rg-cov" data-bloc="1.6" aria-pressed="false">
         <span class="rg-cov-code">B1.6</span>
         <span class="rg-cov-lbl">Développement professionnel</span>
-        <span class="rg-cov-bar"><span style="width:100%"></span></span>
-        <span class="rg-cov-n">5 réalisations</span>
+        <span class="rg-cov-bar"><span style="width:60%"></span></span>
+        <span class="rg-cov-n">3 réalisations</span>
       </button>
     </div>
   </section>
@@ -82,25 +90,24 @@
   <div class="rg-bar">
     <div class="rg-ctx-filter" role="group" aria-label="Filtrer par contexte">
       <button type="button" data-ctx="all" aria-pressed="true">Tout <span>18</span></button>
-      <button type="button" data-ctx="formation" aria-pressed="false">Formation <span>10</span></button>
-      <button type="button" data-ctx="stage" aria-pressed="false">Stage <span>8</span></button>
+      <button type="button" data-ctx="formation" aria-pressed="false">Formation <span>13</span></button>
+      <button type="button" data-ctx="stage" aria-pressed="false">Stage <span>5</span></button>
     </div>
     <p class="rg-status" aria-live="polite"></p>
   </div>
 
   <!-- ══ CARTES ══ -->
   <div class="rg-grid">
-      <article class="rg-card" data-blocs="1.3 1.4 1.6" data-ctx="formation">
+      <article class="rg-card" data-blocs="1.3 1.4" data-ctx="formation">
         <div class="rg-thumb"><img src="Trello_png.jpg" alt="" loading="lazy" /></div>
         <div class="rg-body">
           <div class="rg-meta"><span class="rg-num">RP 01</span><span class="rg-ctx">Formation</span></div>
           <h3 class="rg-title"><a href="competence.html?code=B1.3.3&amp;real=01&amp;from=rectorat">Site web en équipe · FishDB</a></h3>
-          <p class="rg-resume">Site collaboratif sur les espèces marines : tâches planifiées sur Trello, charte graphique et arborescence communes, contenus enrichis grâce à une veille pour la page « Dernières actualités ».</p>
+          <p class="rg-resume">Site collaboratif sur les espèces marines : tâches planifiées sur Trello, charte graphique et arborescence communes, nouvelles fiches et fonctionnalités ajoutées.</p>
           <div class="rg-tools"><span>Trello</span><span>HTML/CSS</span><span>PHP</span><span>MySQL</span></div>
           <div class="rg-codes">
             <a href="competence.html?code=B1.3.3&amp;real=01&amp;from=rectorat" class="rg-code" title="Participer à l'évolution d'un site Web exploitant les données de l'organisation">B1.3.3</a>
             <a href="competence.html?code=B1.4.2&amp;real=01&amp;from=rectorat" class="rg-code" title="Planifier les activités">B1.4.2</a>
-            <a href="competence.html?code=B1.6.2&amp;real=01&amp;from=rectorat" class="rg-code" title="Mettre en œuvre des outils et stratégies de veille informationnelle">B1.6.2</a>
           </div>
         </div>
       </article>
@@ -116,7 +123,7 @@
           </div>
         </div>
       </article>
-      <article class="rg-card" data-blocs="1.5 1.6" data-ctx="formation">
+      <article class="rg-card" data-blocs="1.5" data-ctx="formation">
         <div class="rg-thumb"><img src="MiseEnLignePortfolio.jpg" alt="" loading="lazy" /></div>
         <div class="rg-body">
           <div class="rg-meta"><span class="rg-num">RP 03</span><span class="rg-ctx">Formation</span></div>
@@ -125,7 +132,6 @@
           <div class="rg-tools"><span>GitHub</span><span>GitHub Pages</span><span>VS Code</span></div>
           <div class="rg-codes">
             <a href="competence.html?code=B1.5.2&amp;real=03&amp;from=rectorat" class="rg-code" title="Déployer un service">B1.5.2</a>
-            <a href="competence.html?code=B1.6.1&amp;real=03&amp;from=rectorat" class="rg-code" title="Mettre en place son environnement d'apprentissage personnel">B1.6.1</a>
           </div>
         </div>
       </article>
@@ -153,7 +159,7 @@
           </div>
         </div>
       </article>
-      <article class="rg-card" data-blocs="1.1 1.5" data-ctx="formation">
+      <article class="rg-card" data-blocs="1.1" data-ctx="formation">
         <div class="rg-thumb"><img src="php3.jpg" alt="" loading="lazy" /></div>
         <div class="rg-body">
           <div class="rg-meta"><span class="rg-num">RP 06</span><span class="rg-ctx">Formation</span></div>
@@ -162,7 +168,6 @@
           <div class="rg-tools"><span>MySQL</span><span>SQL</span><span>phpMyAdmin</span></div>
           <div class="rg-codes">
             <a href="competence.html?code=B1.1.1&amp;real=06&amp;from=rectorat" class="rg-code" title="Recenser et identifier les ressources numériques">B1.1.1</a>
-            <a href="competence.html?code=B1.5.2&amp;real=06&amp;from=rectorat" class="rg-code" title="Déployer un service">B1.5.2</a>
           </div>
         </div>
       </article>
@@ -170,11 +175,11 @@
         <div class="rg-thumb"><img src="MoocDeLansiiAttestation.jpg" alt="" loading="lazy" /></div>
         <div class="rg-body">
           <div class="rg-meta"><span class="rg-num">RP 07</span><span class="rg-ctx">Formation</span></div>
-          <h3 class="rg-title"><a href="competence.html?code=B1.6.3&amp;real=07&amp;from=rectorat">Certifications · RGPD · PIX · SecNumacadémie</a></h3>
+          <h3 class="rg-title"><a href="competence.html?code=B1.6.1&amp;real=07&amp;from=rectorat">Certifications · RGPD · PIX · SecNumacadémie</a></h3>
           <p class="rg-resume">Atelier RGPD de la CNIL (5 modules), certification PIX (niveau Indépendant 2) et MOOC SecNumacadémie de l'ANSSI (4 modules à 100 %).</p>
           <div class="rg-tools"><span>CNIL</span><span>PIX</span><span>ANSSI</span></div>
           <div class="rg-codes">
-            <a href="competence.html?code=B1.6.3&amp;real=07&amp;from=rectorat" class="rg-code" title="Gérer son identité professionnelle">B1.6.3</a>
+            <a href="competence.html?code=B1.6.1&amp;real=07&amp;from=rectorat" class="rg-code" title="Mettre en place son environnement d'apprentissage personnel">B1.6.1</a>
           </div>
         </div>
       </article>
@@ -203,27 +208,51 @@
         </div>
       </article>
       <article class="rg-card" data-blocs="1.4" data-ctx="formation">
-        <div class="rg-thumb"><img src="notionCSharpjeu.jpg" alt="" loading="lazy" /></div>
+        <div class="rg-thumb"><img src="notionKanban.png" alt="" loading="lazy" /></div>
         <div class="rg-body">
           <div class="rg-meta"><span class="rg-num">RP 18</span><span class="rg-ctx">Formation</span></div>
-          <h3 class="rg-title"><a href="competence.html?code=B1.4.2&amp;real=18&amp;from=rectorat">Projet en équipe · CSharpjeu</a></h3>
-          <p class="rg-resume">Application .NET MAUI regroupant plusieurs jeux : tâches planifiées et suivies dans un tableau Notion, avec un responsable par tâche. J'ai pris en charge le jeu Puissance 4.</p>
-          <div class="rg-tools"><span>Notion</span><span>.NET MAUI</span><span>C#</span><span>Git</span></div>
+          <h3 class="rg-title"><a href="competence.html?code=B1.4.2&amp;real=18&amp;from=rectorat">Jeux en C# en équipe · CSharpjeu</a></h3>
+          <p class="rg-resume">Application de jeux en C# .NET MAUI : tâches planifiées dans un Kanban Notion, attribuées à chaque membre et suivies de Backlog à Done.</p>
+          <div class="rg-tools"><span>Notion</span><span>C#</span><span>.NET MAUI</span><span>Git</span></div>
           <div class="rg-codes">
             <a href="competence.html?code=B1.4.2&amp;real=18&amp;from=rectorat" class="rg-code" title="Planifier les activités">B1.4.2</a>
           </div>
         </div>
       </article>
-      <article class="rg-card rg-card--stage" data-blocs="1.4" data-ctx="stage">
-        <div class="rg-thumb"><img src="vignettes/rp09.jpg" alt="" loading="lazy" /></div>
+      <article class="rg-card" data-blocs="1.6" data-ctx="formation">
+        <div class="rg-thumb"><img src="cyberNews.png" alt="" loading="lazy" /></div>
         <div class="rg-body">
-          <div class="rg-meta"><span class="rg-num">RP 09</span><span class="rg-ctx">Stage</span></div>
-          <h3 class="rg-title"><a href="competence.html?code=B1.4.1&amp;real=09&amp;from=rectorat">Prise en main et planification du projet IRIS</a></h3>
-          <p class="rg-resume">Analyse de la structure et des contraintes d'IRIS, application en production, puis planification avec ma tutrice des pages à moderniser sur les quatre semaines.</p>
-          <div class="rg-tools"><span>ASP.NET WebForms</span><span>Visual Studio</span></div>
+          <div class="rg-meta"><span class="rg-num">RP 19</span><span class="rg-ctx">Formation</span></div>
+          <h3 class="rg-title"><a href="competence.html?code=B1.6.2&amp;real=19&amp;from=rectorat">Veille technologique · CyberNews &amp; IA générative</a></h3>
+          <p class="rg-resume">Veille sur la cybersécurité avec mon site CyberNews (news classées, résumées et sourcées) et veille sur l'IA générative dans le développement.</p>
+          <div class="rg-tools"><span>PHP</span><span>MySQL</span><span>Google Alerts</span><span>GitHub</span></div>
           <div class="rg-codes">
-            <a href="competence.html?code=B1.4.1&amp;real=09&amp;from=rectorat" class="rg-code" title="Analyser les objectifs et les modalités d'organisation d'un projet">B1.4.1</a>
-            <a href="competence.html?code=B1.4.2&amp;real=09&amp;from=rectorat" class="rg-code" title="Planifier les activités">B1.4.2</a>
+            <a href="competence.html?code=B1.6.2&amp;real=19&amp;from=rectorat" class="rg-code" title="Mettre en œuvre des outils et stratégies de veille informationnelle">B1.6.2</a>
+          </div>
+        </div>
+      </article>
+      <article class="rg-card" data-blocs="1.1" data-ctx="formation">
+        <div class="rg-thumb"><img src="inventaireServices.png" alt="" loading="lazy" /></div>
+        <div class="rg-body">
+          <div class="rg-meta"><span class="rg-num">RP 20</span><span class="rg-ctx">Formation</span></div>
+          <h3 class="rg-title"><a href="competence.html?code=B1.1.1&amp;real=20&amp;from=rectorat">Inventaire d'un poste Windows · PowerShell</a></h3>
+          <p class="rg-resume">Recensement en PowerShell des services et des comptes d'un poste Windows.</p>
+          <div class="rg-tools"><span>PowerShell</span><span>Windows</span></div>
+          <div class="rg-codes">
+            <a href="competence.html?code=B1.1.1&amp;real=20&amp;from=rectorat" class="rg-code" title="Recenser et identifier les ressources numériques">B1.1.1</a>
+          </div>
+        </div>
+      </article>
+      <article class="rg-card" data-blocs="1.1 1.2" data-ctx="formation">
+        <div class="rg-thumb"><img src="compteVerrouille.png" alt="" loading="lazy" /></div>
+        <div class="rg-body">
+          <div class="rg-meta"><span class="rg-num">RP 21</span><span class="rg-ctx">Formation</span></div>
+          <h3 class="rg-title"><a href="competence.html?code=B1.1.6&amp;real=21&amp;from=rectorat">Règles de sécurité des comptes Windows</a></h3>
+          <p class="rg-resume">Mise en place d'une politique de mots de passe et de verrouillage des comptes, puis test et déblocage d'un compte verrouillé.</p>
+          <div class="rg-tools"><span>Windows</span><span>Stratégie de sécurité</span><span>PowerShell</span></div>
+          <div class="rg-codes">
+            <a href="competence.html?code=B1.1.6&amp;real=21&amp;from=rectorat" class="rg-code" title="Vérifier le respect des règles d'utilisation des ressources numériques">B1.1.6</a>
+            <a href="competence.html?code=B1.2.2&amp;real=21&amp;from=rectorat" class="rg-code" title="Traiter des demandes concernant les services réseau et système">B1.2.2</a>
           </div>
         </div>
       </article>
@@ -239,29 +268,15 @@
           </div>
         </div>
       </article>
-      <article class="rg-card rg-card--stage" data-blocs="1.2" data-ctx="stage">
-        <div class="rg-thumb"><img src="vignettes/rp11.jpg" alt="" loading="lazy" /></div>
-        <div class="rg-body">
-          <div class="rg-meta"><span class="rg-num">RP 11</span><span class="rg-ctx">Stage</span></div>
-          <h3 class="rg-title"><a href="competence.html?code=B1.2.3&amp;real=11&amp;from=rectorat">Résolution d'un bug d'affichage (menus déroulants)</a></h3>
-          <p class="rg-resume">Diagnostic dans les DevTools d'un décalage des menus DevExpress causé par une propriété CSS transform, puis correction sans effet sur les autres pages.</p>
-          <div class="rg-tools"><span>DevTools</span><span>DevExpress</span><span>CSS</span></div>
-          <div class="rg-codes">
-            <a href="competence.html?code=B1.2.3&amp;real=11&amp;from=rectorat" class="rg-code" title="Traiter des demandes concernant les applications">B1.2.3</a>
-          </div>
-        </div>
-      </article>
       <article class="rg-card rg-card--stage" data-blocs="1.1" data-ctx="stage">
         <div class="rg-thumb"><img src="librairieIconesIRIS.png" alt="" loading="lazy" /></div>
         <div class="rg-body">
           <div class="rg-meta"><span class="rg-num">RP 12</span><span class="rg-ctx">Stage</span></div>
-          <h3 class="rg-title"><a href="competence.html?code=B1.1.1&amp;real=12&amp;from=rectorat">Remplacement des icônes et respect des conventions d'IRIS</a></h3>
+          <h3 class="rg-title"><a href="competence.html?code=B1.1.2&amp;real=12&amp;from=rectorat">Remplacement des icônes et respect des conventions d'IRIS</a></h3>
           <p class="rg-resume">Recensement de la bibliothèque d'icônes et remplacement par des ressources sous licence claire, en respectant la charte et les conventions de code de l'équipe.</p>
           <div class="rg-tools"><span>SVG</span><span>C#</span><span>Flaticon</span></div>
           <div class="rg-codes">
-            <a href="competence.html?code=B1.1.1&amp;real=12&amp;from=rectorat" class="rg-code" title="Recenser et identifier les ressources numériques">B1.1.1</a>
             <a href="competence.html?code=B1.1.2&amp;real=12&amp;from=rectorat" class="rg-code" title="Exploiter des référentiels, normes et standards">B1.1.2</a>
-            <a href="competence.html?code=B1.1.6&amp;real=12&amp;from=rectorat" class="rg-code" title="Vérifier le respect des règles d'utilisation des ressources numériques">B1.1.6</a>
           </div>
         </div>
       </article>
@@ -269,12 +284,11 @@
         <div class="rg-thumb"><img src="vignettes/rp13.jpg" alt="" loading="lazy" /></div>
         <div class="rg-body">
           <div class="rg-meta"><span class="rg-num">RP 13</span><span class="rg-ctx">Stage</span></div>
-          <h3 class="rg-title"><a href="competence.html?code=B1.2.1&amp;real=13&amp;from=rectorat">Correction de données via des requêtes SQL</a></h3>
-          <p class="rg-resume">Qualification de deux demandes d'utilisateurs (HTML brut affiché, suppression impossible) en interrogeant la base, puis correction validée par ma tutrice.</p>
+          <h3 class="rg-title"><a href="competence.html?code=B1.2.1&amp;real=13&amp;from=rectorat">Optimisation de la zone de texte et correction de données en SQL</a></h3>
+          <p class="rg-resume">Analyse SQL avant d'optimiser la zone de texte d'IRIS, puis correction d'un champ qui bloquait la suppression d'un processus, validée par ma tutrice.</p>
           <div class="rg-tools"><span>SQL Server</span><span>SSMS</span></div>
           <div class="rg-codes">
             <a href="competence.html?code=B1.2.1&amp;real=13&amp;from=rectorat" class="rg-code" title="Collecter, suivre et orienter des demandes">B1.2.1</a>
-            <a href="competence.html?code=B1.2.3&amp;real=13&amp;from=rectorat" class="rg-code" title="Traiter des demandes concernant les applications">B1.2.3</a>
           </div>
         </div>
       </article>
@@ -288,19 +302,6 @@
           <div class="rg-codes">
             <a href="competence.html?code=B1.5.1&amp;real=14&amp;from=rectorat" class="rg-code" title="Réaliser les tests d'intégration et d'acceptation d'un service">B1.5.1</a>
             <a href="competence.html?code=B1.5.2&amp;real=14&amp;from=rectorat" class="rg-code" title="Déployer un service">B1.5.2</a>
-          </div>
-        </div>
-      </article>
-      <article class="rg-card rg-card--stage" data-blocs="1.6" data-ctx="stage">
-        <div class="rg-thumb"><img src="vignettes/rp15.jpg" alt="" loading="lazy" /></div>
-        <div class="rg-body">
-          <div class="rg-meta"><span class="rg-num">RP 15</span><span class="rg-ctx">Stage</span></div>
-          <h3 class="rg-title"><a href="competence.html?code=B1.6.1&amp;real=15&amp;from=rectorat">Apprentissage de nouveaux outils (ASP.NET, DevExpress, SSMS)</a></h3>
-          <p class="rg-resume">Formation autonome à des technologies inconnues avant le stage, grâce à la documentation officielle, au code existant et aux échanges avec l'équipe.</p>
-          <div class="rg-tools"><span>ASP.NET</span><span>DevExpress</span><span>SSMS</span></div>
-          <div class="rg-codes">
-            <a href="competence.html?code=B1.6.1&amp;real=15&amp;from=rectorat" class="rg-code" title="Mettre en place son environnement d'apprentissage personnel">B1.6.1</a>
-            <a href="competence.html?code=B1.6.2&amp;real=15&amp;from=rectorat" class="rg-code" title="Mettre en œuvre des outils et stratégies de veille informationnelle">B1.6.2</a>
           </div>
         </div>
       </article>
@@ -337,6 +338,54 @@
   Portfolio de <a href="index.html">Nathan Poret</a> · BTS SIO SLAM · Session 2027 · Lycée La Châtaigneraie
 </footer>
 
+<script>
+  // Regroupe les cartes RP par sous-compétence : une seule carte quand
+  // plusieurs réalisations prouvent la même sous-compétence (ex. RP 08 et RP 21 en B1.2.2).
+  (function () {
+    const grid = document.querySelector('.rg-grid');
+    const groups = new Map();
+    grid.querySelectorAll('.rg-card').forEach(card => {
+      const rp = {
+        num:   card.querySelector('.rg-num').textContent.trim(),
+        titre: card.querySelector('.rg-title').textContent.trim(),
+        ctx:   card.dataset.ctx,
+        thumb: card.querySelector('.rg-thumb img')?.getAttribute('src'),
+        tools: [...card.querySelectorAll('.rg-tools span')].map(s => s.textContent)
+      };
+      card.querySelectorAll('.rg-code').forEach(a => {
+        const code = a.textContent.trim();
+        if (!groups.has(code)) groups.set(code, { label: a.title, rps: [] });
+        groups.get(code).rps.push(rp);
+      });
+    });
+
+    const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+    const order = (a, b) => a.localeCompare(b, undefined, { numeric: true });
+    grid.innerHTML = [...groups.keys()].sort(order).map(code => {
+      const g = groups.get(code);
+      const ctxs = [...new Set(g.rps.map(r => r.ctx))];
+      const tools = [...new Set(g.rps.flatMap(r => r.tools))].slice(0, 6);
+      const n = g.rps.length;
+      return `
+      <article class="rg-card${ctxs.length === 1 && ctxs[0] === 'stage' ? ' rg-card--stage' : ''}"
+               data-blocs="${code.slice(1, 4)}" data-ctx="${ctxs.join(' ')}">
+        <div class="rg-thumb"><img src="${esc(g.rps[0].thumb || '')}" alt="" loading="lazy" /></div>
+        <div class="rg-body">
+          <div class="rg-meta">
+            <span class="rg-num">${code}</span>
+            ${ctxs.map(c => `<span class="rg-ctx${c === 'stage' ? ' is-stage' : ''}">${c === 'stage' ? 'Stage' : 'Formation'}</span>`).join('')}
+          </div>
+          <h3 class="rg-title"><a href="competence.html?code=${code}&amp;from=rectorat">${esc(g.label)}</a></h3>
+          <ul class="rg-reals">
+            ${g.rps.map(r => `<li><span class="rg-num">${r.num.replace('RP ', '')}</span><span>${esc(r.titre)}</span></li>`).join('')}
+          </ul>
+          <div class="rg-tools">${tools.map(t => `<span>${esc(t)}</span>`).join('')}</div>
+          <p class="rg-count">${n} réalisation${n > 1 ? 's' : ''}</p>
+        </div>
+      </article>`;
+    }).join('');
+  })();
+</script>
 <script src="nav.js"></script>
 <script>
   // Filtres : une compétence (B1.x) et/ou un contexte (formation / stage)
@@ -353,7 +402,7 @@
       let shown = 0;
       cards.forEach(c => {
         const ok = (!bloc || c.dataset.blocs.split(' ').includes(bloc)) &&
-                   (ctx === 'all' || c.dataset.ctx === ctx);
+                   (ctx === 'all' || c.dataset.ctx.split(' ').includes(ctx));
         c.hidden = !ok;
         if (ok) shown++;
       });
@@ -362,7 +411,7 @@
       reset.hidden = !bloc && ctx === 'all';
       empty.hidden = shown > 0;
       status.textContent = (bloc || ctx !== 'all')
-        ? shown + ' réalisation' + (shown > 1 ? 's' : '') + (bloc ? ' pour B' + bloc : '')
+        ? shown + ' sous-compétence' + (shown > 1 ? 's' : '') + (bloc ? ' pour B' + bloc : '')
         : '';
       // Garde le filtre dans l'adresse (#B1.2) pour pouvoir le partager ou y revenir
       history.replaceState(null, '', bloc ? '#B' + bloc : location.pathname);
